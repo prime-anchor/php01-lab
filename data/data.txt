@@ -1,0 +1,4 @@
+2026-12-17 04:38:30/株式会社PrimeAnchor/下村浩気/test@primeanchor.co.jp/1年未満/Python
+2026-12-17 04:38:56/株式会社PrimeAnchor/田中太郎/test@primeanchor.co.jp/4-5年/Ruby
+2026-12-17 05:13:19/株式会社PrimeAnchor/山田花子/test@primeanchor.co.jp/4-5年/C#
+2026-12-17 05:21:43/株式会社PrimeAnchor/山田花子/test@primeanchor.co.jp/4-5年/C#
